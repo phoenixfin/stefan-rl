@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Code and per-seed results for: Reinforcement learning for moving-boundary control: a benchmark checked against the two-phase Stefan problem, and an audit of policy-gradient training"
+type: software
+authors:
+  - family-names: "Ihsan"
+    given-names: "Aditya Firman"
+    orcid: "https://orcid.org/0000-0002-1201-7198"
+    affiliation: "School of Computing, Telkom University, Bandung, Indonesia"
+repository-code: "https://github.com/phoenixfin/stefan-rl"
+license: MIT
+keywords:
+  - reinforcement learning
+  - Stefan problem
+  - moving-boundary control
+  - PI control
+  - benchmark
+# After publication, add a preferred-citation block with the journal reference and DOI.

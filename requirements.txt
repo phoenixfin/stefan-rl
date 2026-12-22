@@ -1,0 +1,6 @@
+# Tested with Python 3.11.17, NumPy 2.4.6, pandas 2.3.3, SciPy 1.17.1, Matplotlib 3.11.2.
+# TensorFlow is NOT required (the evolution-strategies code is a NumPy port).
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.7

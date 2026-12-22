@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Local tool settings and editor/OS files
+.claude/
+.vscode/
+.idea/
+Microsoft/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+
+# LaTeX build products
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.abs
+*.pdf
+
+# Manuscripts, cover letters and submission material are not part of the public code release
+paper/
+latex/
+prev/
+docs/
+submission_ifac/
+submission_rico/
+submission_rinam/
+submission_nca/
+stefan_rl_paper.ipynb
+
+# Large scratch output (shard pickles etc.)
+*.pkl
+*.pickle
+*.npz

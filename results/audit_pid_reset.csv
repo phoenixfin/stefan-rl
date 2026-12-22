@@ -1,0 +1,3 @@
+evaluation,success,mae
+as submitted (state carried across episodes),1.000,0.01151
+fresh controller per episode,1.000,0.00268

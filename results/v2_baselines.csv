@@ -1,0 +1,8 @@
+method,success,tail_err,final_err
+constant (mid),0.1400,0.08730,0.08730
+constant (best level, hindsight),0.1850,0.07412,0.07412
+bang-bang,0.6100,0.01594,0.01688
+PI[none],1.0000,0.00317,0.00305
+PI[nominal],1.0000,0.00313,0.00316
+PI[oracle],1.0000,0.00312,0.00312
+open-loop nominal feed-forward,0.2850,0.03981,0.03981

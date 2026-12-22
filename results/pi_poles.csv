@@ -1,0 +1,9 @@
+key,value
+kp,0.5
+ki,8.0
+episodes,200
+slowest_decay_rate,1.012416177005113
+fastest_decay_rate,4.466235087706588
+frac_complex_poles,0.2
+max_pole_difference_vs_finite_difference_jacobian,1.4522327106147895e-09
+all_stable,1
