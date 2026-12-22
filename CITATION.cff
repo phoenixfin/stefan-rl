@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-1201-7198"
     affiliation: "School of Computing, Telkom University, Bandung, Indonesia"
 repository-code: "https://github.com/phoenixfin/stefan-rl"
+doi: "10.5281/zenodo.25527308"
 license: MIT
 keywords:
   - reinforcement learning
